@@ -6,7 +6,7 @@
 
 Опубликовано на GitHub Pages: https://ymmm2288756-lang.github.io/coffee-demos/
 
-Таблица контактов: `../TABLE_COFFEE_NEW.md` и `../TABLE_COFFEE_NEW.csv` (телефон, ссылки «написать», карта, демо-сайт, а также готовые тексты первого и второго сообщения в колонках `first_question` и `second_hint`). Отдельная подборка тех же текстов: `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`.
+Таблица контактов: `../TABLE_COFFEE_NEW.md` и `../TABLE_COFFEE_NEW.csv` (в начале — готовые тексты первого и второго сообщения, дальше телефон, ссылки «написать», карта, демо-сайт; в CSV — колонки `first_question` и `second_hint` сразу после `name`). Отдельная подборка тех же текстов: `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`.
 
 ## Что внутри
 

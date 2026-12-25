@@ -59,14 +59,14 @@ md.push(
 );
 md.push("");
 md.push(
-  "В последних колонках — готовые тексты для первого и второго сообщения (как в `COFFEE_MESSAGES.md`): сначала короткий вопрос, как у них принимают заказы онлайн или офлайн, затем лёгкий намёк на демо-страницу. Второе сообщение отправлять только после ответа или один раз, если молчат.",
+  "Готовые тексты для первого и второго сообщения — сразу после названия (в CSV — колонки `first_question` и `second_hint`): сначала короткий вопрос, как у них принимают заказы онлайн или офлайн, затем лёгкий намёк на демо-страницу. Второе сообщение отправлять только после ответа или один раз, если молчат.",
 );
 md.push("");
 md.push(
   "Демо-сайты: " + BASE + " (каталог) · например, [" + clinics[0].name + "](" + demoUrl(clinics[0]) + ").",
 );
 md.push("");
-md.push("| № | Название | Город | Адрес | Телефон | Написать в мессенджер или соцсеть | Часы работы | Рейтинг | Демо-сайт | Карточка на карте | 1-е сообщение: вопрос | 2-е сообщение: лёгкий намёк |");
+md.push("| № | Название | 1-е сообщение: вопрос | 2-е сообщение: лёгкий намёк | Город | Адрес | Телефон | Написать в мессенджер или соцсеть | Часы работы | Рейтинг | Демо-сайт | Карточка на карте |");
 md.push("|---|---|---|---|---|---|---|---|---|---|---|---|");
 for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
   const rating = c.rating == null ? "—" : fmtNum(c.rating) + " из 5 (" + c.ratingCount + " " + plural(c.ratingCount, "оценка", "оценки", "оценок") + (c.reviews ? ", " + c.reviews + " " + plural(c.reviews, "отзыв", "отзыва", "отзывов") : "") + ")";
@@ -83,6 +83,8 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
       [
         c.index,
         c.name,
+        msg1(c),
+        msg2(c),
         c.city,
         c.address,
         c.phone,
@@ -91,8 +93,6 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
         rating,
         "[открыть](" + demoUrl(c) + ")",
         "[карточка](" + c.mapsUrl + ")",
-        msg1(c),
-        msg2(c),
       ]
         .map(mdCell)
         .join(" | ") +
@@ -106,6 +106,8 @@ const header = [
   "#",
   "city",
   "name",
+  "first_question",
+  "second_hint",
   "address",
   "phone",
   "hours",
@@ -123,8 +125,6 @@ const header = [
   "map_url",
   "demo_url",
   "slug",
-  "first_question",
-  "second_hint",
 ];
 const rows = [header.join(",")];
 for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
@@ -134,6 +134,8 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
       c.index,
       c.city,
       c.name,
+      msg1(c),
+      msg2(c),
       c.address,
       c.phone,
       c.hours,
@@ -151,8 +153,6 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
       c.mapsUrl,
       demoUrl(c),
       c.slug,
-      msg1(c),
-      msg2(c),
     ]
       .map(csvCell)
       .join(","),
