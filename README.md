@@ -6,7 +6,7 @@
 
 Опубликовано на GitHub Pages: https://ymmm2288756-lang.github.io/coffee-demos/
 
-Таблица контактов: `../TABLE_COFFEE_NEW.md` и `../TABLE_COFFEE_NEW.csv` (телефон, ссылки «написать», карта, демо-сайт). Тексты для первого сообщения кофейням: `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`.
+Таблица контактов: `../TABLE_COFFEE_NEW.md` и `../TABLE_COFFEE_NEW.csv` (телефон, ссылки «написать», карта, демо-сайт). Тексты для кофеен (по два сообщения на каждую — вопрос и лёгкий намёк): `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`.
 
 ## Что внутри
 
@@ -17,7 +17,7 @@
 | `scripts/postbuild.mjs` | После `vite build` генерирует 50 HTML-страниц с индивидуальными `title`, `description`, OG-тегами, `data-slug`, `noindex` и относительными путями |
 | `scripts/build-data.mjs` | Собирает `data/clinics.json` из `data/shops.json` и `data/reviews.json`: slug, падежи городов, темы, телефоны, пересказы отзывов |
 | `scripts/build-tables.mjs` | Собирает `../TABLE_COFFEE_NEW.md` и `../TABLE_COFFEE_NEW.csv` из `data/clinics.json` |
-| `scripts/build-messages.mjs` | Собирает `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`: по персональному сообщению «вопрос о проблеме → решение» для каждой кофейни |
+| `scripts/build-messages.mjs` | Собирает `../COFFEE_MESSAGES.md` и `../COFFEE_MESSAGES.csv`: на каждую кофейню два персональных сообщения — первый вопрос о заказах (онлайн/офлайн) без намёка на сайт, второй лёгкий намёк на демо-страницу |
 | `data/shops.json` | 50 исходных карточек, выгруженных из открытых карточек Яндекс Карт |
 | `data/reviews.json` | По 3 пересказа реальных отзывов для каждой кофейни (оценка и дата — как на странице отзывов Яндекс Карт; без имён авторов) |
 | `data/clinics.json` | 50 карточек кофеен — единственный источник данных для фронтенда |
