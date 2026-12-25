@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { firstQuestion, secondHint } from "./messages-text.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repoRoot = resolve(root, "..");
@@ -9,25 +10,6 @@ const clinics = JSON.parse(readFileSync(resolve(root, "data", "clinics.json"), "
 
 const SOCIAL_LABEL = { telegram: "Telegram", whatsapp: "WhatsApp", vkontakte: "VK", max: "MAX", viber: "Viber" };
 const fmtRating = (v) => Number(v).toFixed(1).replace(".", ",");
-const brandOf = (c) => c.name.match(/^кофейня\s+(.+)$/i)?.[1]; // «Кофейня 1554» → «1554»
-
-// Первое сообщение — только вопрос о заказах. Ни слова про сайт, страницы, демо и ссылки.
-function firstQuestion(c, n) {
-  const name = brandOf(c) || c.name;
-  if (n === 0) {
-    return `Здравствуйте! Подскажите, как у вас в кофейне «${name}» ${c.cityPrep} принимают заказы — онлайн (через мессенджер или по телефону) или только офлайн, когда гость приходит в зал? Можно ли у вас заранее что-то заказать?`;
-  }
-  if (n === 1) {
-    return `Добрый день! Уточните, пожалуйста, как в кофейне «${name}» ${c.cityPrep} устроен приём заказов: можно оформить онлайн (через мессенджер или по телефону) или только прийти офлайн? Хочется понять, как у вас это работает.`;
-  }
-  return `Здравствуйте! Хочу уточнить по кофейне «${name}» ${c.cityPrep}: заказы у вас только офлайн в зале или можно заранее заказать онлайн (через мессенджер или по телефону)? И как вам удобнее принимать такие заказы?`;
-}
-
-// Второе сообщение — лёгкий намёк на решение, без давления. Отправлять после ответа или один раз, если молчат.
-function secondHint(c, demoUrl) {
-  const name = brandOf(c) || c.name;
-  return `Если вдруг захочется, чтобы заказы, часы и контакты были в одном месте, у меня есть небольшой демо-проект страницы для кофейни «${name}»: ${demoUrl}. Можно просто посмотреть как идею, ни к чему не обязывает. Это демо-концепт, не официальный сайт; если не актуально — напишите, и я удалю его по первой просьбе.`;
-}
 
 const rows = [];
 for (const c of clinics) {

@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { firstQuestion, secondHint } from "./messages-text.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repoRoot = resolve(root, "..");
@@ -27,6 +28,8 @@ const plural = (n, one, few, many) => {
 };
 
 const demoUrl = (c) => BASE + c.slug + "/";
+const msg1 = (c) => firstQuestion(c, (c.index - 1) % 3);
+const msg2 = (c) => secondHint(c, demoUrl(c));
 
 const writeParts = (c) => {
   const parts = [];
@@ -52,15 +55,19 @@ md.push("");
 md.push(
   "Собрано по открытым карточкам Яндекс Карт " +
     DEMO_DATE +
-    ". Все 50 кофеен — новые: их нет среди 51 кофейни из `TABLE_COFFEE.csv`. Телефоны и ссылки — как в карточках организаций. В колонке «Написать» — только публичные ссылки из карточки (Telegram, WhatsApp, VK, MAX, Viber) и сайт, если он указан; у каждой кофейни есть и телефон, и минимум один способ написать. Демо-сайты сделаны в редакционном стиле «Шмульберк»; это не официальные сайты, на каждой странице стоит плашка «Демо-концепт» и `noindex, nofollow`.",
+    ". Все 50 кофеен — новые: их нет среди 51 кофейни из `TABLE_COFFEE.csv`. Телефоны и ссылки — как в карточках организаций. В колонке «Написать» — только публичные ссылки из карточки (Telegram, WhatsApp, VK, MAX, Viber) и сайт, если он указан; Telegram ведёт в личный чат, а не в канал. У каждой кофейни есть и телефон, и минимум один способ написать. Демо-сайты сделаны в редакционном стиле «Шмульберк»; это не официальные сайты, на каждой странице стоит плашка «Демо-концепт» и `noindex, nofollow`.",
+);
+md.push("");
+md.push(
+  "В последних колонках — готовые тексты для первого и второго сообщения (как в `COFFEE_MESSAGES.md`): сначала короткий вопрос, как у них принимают заказы онлайн или офлайн, затем лёгкий намёк на демо-страницу. Второе сообщение отправлять только после ответа или один раз, если молчат.",
 );
 md.push("");
 md.push(
   "Демо-сайты: " + BASE + " (каталог) · например, [" + clinics[0].name + "](" + demoUrl(clinics[0]) + ").",
 );
 md.push("");
-md.push("| № | Название | Город | Адрес | Телефон | Написать в мессенджер или соцсеть | Часы работы | Рейтинг | Демо-сайт | Карточка на карте |");
-md.push("|---|---|---|---|---|---|---|---|---|---|");
+md.push("| № | Название | Город | Адрес | Телефон | Написать в мессенджер или соцсеть | Часы работы | Рейтинг | Демо-сайт | Карточка на карте | 1-е сообщение: вопрос | 2-е сообщение: лёгкий намёк |");
+md.push("|---|---|---|---|---|---|---|---|---|---|---|---|");
 for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
   const rating = c.rating == null ? "—" : fmtNum(c.rating) + " из 5 (" + c.ratingCount + " " + plural(c.ratingCount, "оценка", "оценки", "оценок") + (c.reviews ? ", " + c.reviews + " " + plural(c.reviews, "отзыв", "отзыва", "отзывов") : "") + ")";
   const write = writeParts(c)
@@ -84,6 +91,8 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
         rating,
         "[открыть](" + demoUrl(c) + ")",
         "[карточка](" + c.mapsUrl + ")",
+        msg1(c),
+        msg2(c),
       ]
         .map(mdCell)
         .join(" | ") +
@@ -114,6 +123,8 @@ const header = [
   "map_url",
   "demo_url",
   "slug",
+  "first_question",
+  "second_hint",
 ];
 const rows = [header.join(",")];
 for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
@@ -140,6 +151,8 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
       c.mapsUrl,
       demoUrl(c),
       c.slug,
+      msg1(c),
+      msg2(c),
     ]
       .map(csvCell)
       .join(","),
