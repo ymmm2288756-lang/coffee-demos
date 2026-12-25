@@ -158,6 +158,6 @@ for (const c of [...clinics].sort((a, b) => a.index - b.index)) {
       .join(","),
   );
 }
-writeFileSync(resolve(repoRoot, "TABLE_COFFEE_NEW.csv"), rows.join("\r\n") + "\r\n", "utf8");
+writeFileSync(resolve(repoRoot, "TABLE_COFFEE_NEW.csv"), "\uFEFF" + rows.join("\r\n") + "\r\n", "utf8");
 
 console.log("Wrote TABLE_COFFEE_NEW.md and TABLE_COFFEE_NEW.csv for", clinics.length, "shops");
