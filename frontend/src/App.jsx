@@ -19,6 +19,11 @@ import { ArtBean, ArtCup, ArtCezve, TileIcon, FeatureIcon, ArrowUpRight, ArrowDo
 const CLINICS = CLINICS_JSON.clinics;
 const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === "1";
 const pad2 = (n) => String(n).padStart(2, "0");
+const MONTHS = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"];
+const reviewDate = (iso) => {
+  const d = new Date(String(iso || "") + "T00:00:00Z");
+  return Number.isNaN(d.getTime()) ? "" : MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear();
+};
 
 function SectionTop({ label, index, dark = false }) {
   return (
@@ -772,6 +777,7 @@ function ReviewsSection({ clinic, no }) {
   const ratingPct = Math.round((Number(clinic.rating) / 5) * 100);
   const reviewsPct = count > 0 ? Math.min(100, Math.round((clinic.reviews / count) * 100)) : 0;
   const allReviews = reviewsUrl(clinic);
+  const list = Array.isArray(clinic.reviewList) ? clinic.reviewList.filter((r) => r && r.text) : [];
 
   return (
     <section className="section reviews" id="reviews" aria-labelledby="reviews-title">
@@ -820,23 +826,50 @@ function ReviewsSection({ clinic, no }) {
             </div>
           </div>
         </div>
-        <div className="review-grid review-grid-single">
-          <article className="review-card">
-            <p className="review-tag">
-              <span>Рейтинг кофейни</span>
-              <span className="review-rating">Оценка {formatRating(clinic.rating)} из 5</span>
+        {list.length > 0 ? (
+          <div className="review-grid review-grid-list">
+            {list.map((r, i) => {
+              const dt = reviewDate(r.date);
+              return (
+                <article className="review-card" key={i}>
+                  <p className="review-tag">
+                    <span>Отзыв{dt ? " · " + dt : ""}</span>
+                    <span className="review-rating">Оценка {formatRating(r.rating)} из 5</span>
+                  </p>
+                  <p className="review-statement">{r.text}</p>
+                </article>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="review-grid review-grid-single">
+            <article className="review-card">
+              <p className="review-tag">
+                <span>Рейтинг кофейни</span>
+                <span className="review-rating">Оценка {formatRating(clinic.rating)} из 5</span>
+              </p>
+              <p className="review-statement">
+                Посетители оценили кофейню на {formatRating(clinic.rating)} из 5. Оценок — {clinic.ratingCount},{" "}
+                отзывов — {clinic.reviews}. Средняя оценка по всем отзывам и оценкам.
+              </p>
+            </article>
+          </div>
+        )}
+        <div className="reviews-foot">
+          {list.length > 0 ? (
+            <p className="reviews-note">
+              Короткие пересказы реальных отзывов посетителей без имён авторов. Полные тексты и все оценки — в
+              карточке кофейни.
             </p>
-            <p className="review-statement">
-              Посетители оценили кофейню на {formatRating(clinic.rating)} из 5. Оценок — {clinic.ratingCount},{" "}
-              отзывов — {clinic.reviews}. Средняя оценка по всем отзывам и оценкам.
-            </p>
-            {allReviews ? (
-              <a className="review-link" href={allReviews} target="_blank" rel="noopener noreferrer">
-                Смотреть отзывы
-                <ArrowUpRight />
-              </a>
-            ) : null}
-          </article>
+          ) : (
+            <span />
+          )}
+          {allReviews ? (
+            <a className="review-link" href={allReviews} target="_blank" rel="noopener noreferrer">
+              Смотреть все отзывы
+              <ArrowUpRight />
+            </a>
+          ) : null}
         </div>
       </div>
     </section>

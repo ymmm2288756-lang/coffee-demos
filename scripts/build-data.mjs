@@ -73,6 +73,13 @@ try {
 }
 
 const out = [];
+const reviewPath = resolve(root, "data", "reviews.json");
+let reviewMap = {};
+try {
+  reviewMap = JSON.parse(readFileSync(reviewPath, "utf8"));
+} catch {
+  console.warn("build-data: data/reviews.json not found, reviewList will be empty");
+}
 for (const c of rawShops) {
   const city = c.city;
   const displayName = cleanName(c.name);
@@ -105,6 +112,7 @@ for (const c of rawShops) {
     rating: c.rating,
     ratingCount: c.ratingCount,
     reviews: c.reviews,
+    reviewList: (reviewMap[String(c.id)] || []).map((r) => ({ rating: Number(r.rating), date: r.date, text: r.text })),
     socials: (c.socials || []).map((s) => ({ type: s.type, url: s.url })),
     mapsUrl: c.mapUrl,
     source: "Яндекс Карты",
@@ -120,4 +128,11 @@ writeFileSync(
   JSON.stringify({ generated: new Date().toISOString().slice(0, 10), source: "data/shops.json", clinics: out }, null, 1),
   "utf8",
 );
-console.log("clinics.json:", out.length, "unique slugs:", new Set(out.map((c) => c.slug)).size);
+console.log(
+  "clinics.json:",
+  out.length,
+  "unique slugs:",
+  new Set(out.map((c) => c.slug)).size,
+  "review lists:",
+  out.filter((c) => c.reviewList.length).length,
+);
