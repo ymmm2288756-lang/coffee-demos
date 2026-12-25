@@ -1,0 +1,16 @@
+﻿{
+  "name": "coffee-demos-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fastify": "^5.12.10"
+  }
+}

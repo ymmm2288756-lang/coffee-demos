@@ -1,0 +1,1957 @@
+{
+ "shops": [
+  {
+   "id": "195075538071",
+   "city": "Архангельск",
+   "name": "Напекла",
+   "address": "Архангельск, улица Логинова, 19",
+   "addressShort": "ул. Логинова, 19, Архангельск",
+   "phone": "+7 (902) 190-13-08",
+   "phones": [
+    "+7 (902) 190-13-08",
+    "+7 (953) 934-24-29"
+   ],
+   "hours": "ежедневно, 09:00–21:00",
+   "rating": 4.9,
+   "ratingCount": 243,
+   "reviews": 121,
+   "categories": [
+    "Кондитерская",
+    "кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/napeklaa"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/napek_la"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.530238,
+    64.548548
+   ],
+   "seoname": "napekla",
+   "mapUrl": "https://yandex.ru/maps/org/napekla/195075538071/"
+  },
+  {
+   "id": "53096403945",
+   "city": "Архангельск",
+   "name": "Счастливый Северянин",
+   "address": "Архангельск, Новгородский проспект, 32",
+   "addressShort": "Новгородский просп., 32, Архангельск",
+   "phone": "+7 (991) 114-02-05",
+   "phones": [
+    "+7 (991) 114-02-05"
+   ],
+   "hours": "пн-пт 09:00–20:00; сб,вс 10:00–20:00",
+   "rating": 4.9,
+   "ratingCount": 176,
+   "reviews": 118,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+79911140205"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/happynortherner"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.552024,
+    64.533535
+   ],
+   "seoname": "schastlivy_severyanin",
+   "mapUrl": "https://yandex.ru/maps/org/schastlivy_severyanin/53096403945/"
+  },
+  {
+   "id": "1681873817",
+   "city": "Белгород",
+   "name": "Комод",
+   "address": "Белгород, Театральный проезд, 1",
+   "addressShort": "Театральный пр., 1, Белгород",
+   "phone": "+7 (920) 559-74-74",
+   "phones": [
+    "+7 (920) 559-74-74"
+   ],
+   "hours": "пн-чт 07:30–23:00; пт 07:30–00:00; сб 08:00–00:00; вс 08:00–23:00",
+   "rating": 5.0,
+   "ratingCount": 2297,
+   "reviews": 817,
+   "categories": [
+    "Кофейня",
+    "магазин чая",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+79205597474"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/komodcafe"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    36.585363,
+    50.593676
+   ],
+   "seoname": "komod",
+   "mapUrl": "https://yandex.ru/maps/org/komod/1681873817/"
+  },
+  {
+   "id": "1164814897",
+   "city": "Белгород",
+   "name": "Имбирный пряник",
+   "address": "Белгород, Гражданский проспект, 56",
+   "addressShort": "Гражданский просп., 56, Белгород",
+   "phone": "+7 (910) 323-84-52",
+   "phones": [
+    "+7 (910) 323-84-52"
+   ],
+   "hours": "пн-пт 08:00–22:30; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1998,
+   "reviews": 821,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/imbirnypryanik31"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    36.589781,
+    50.595361
+   ],
+   "seoname": "imbirny_pryanik",
+   "mapUrl": "https://yandex.ru/maps/org/imbirny_pryanik/1164814897/"
+  },
+  {
+   "id": "220415394217",
+   "city": "Белгород",
+   "name": "КофеВино",
+   "address": "Белгород, улица Мичурина, 52",
+   "addressShort": "ул. Мичурина, 52, Белгород",
+   "phone": "+7 (995) 684-76-39",
+   "phones": [
+    "+7 (995) 684-76-39"
+   ],
+   "hours": "пн-пт 07:30–22:00; сб,вс 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1441,
+   "reviews": 605,
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/tvoekofevino"
+    }
+   ],
+   "siteUrl": "http://taplink.cc/tvoe_kofevino",
+   "urls": [
+    "http://taplink.cc/tvoe_kofevino"
+   ],
+   "coords": [
+    36.583992,
+    50.612589
+   ],
+   "seoname": "kofevino",
+   "mapUrl": "https://yandex.ru/maps/org/kofevino/220415394217/"
+  },
+  {
+   "id": "1120841244",
+   "city": "Брянск",
+   "name": "Микале",
+   "address": "Брянск, улица Пересвета, 30А",
+   "addressShort": "ул. Пересвета, 30А, Брянск",
+   "phone": "+7 (4832) 40-99-49",
+   "phones": [
+    "+7 (4832) 40-99-49",
+    "+7 (4832) 40-99-49",
+    "+7 (4832) 40-99-49"
+   ],
+   "hours": "ежедневно, 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 2220,
+   "reviews": 1032,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/mikaledom"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/mikale_dom"
+    }
+   ],
+   "siteUrl": "https://kofejnja-mikale-br.clients.site/",
+   "urls": [
+    "https://kofejnja-mikale-br.clients.site/"
+   ],
+   "coords": [
+    34.339543,
+    53.23983
+   ],
+   "seoname": "mikale",
+   "mapUrl": "https://yandex.ru/maps/org/mikale/1120841244/"
+  },
+  {
+   "id": "72298442736",
+   "city": "Брянск",
+   "name": "Фиби",
+   "address": "Брянск, улица Дуки, 77",
+   "addressShort": "ул. Дуки, 77, Брянск",
+   "phone": "+7 (906) 500-95-55",
+   "phones": [
+    "+7 (906) 500-95-55"
+   ],
+   "hours": "ежедневно, 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1008,
+   "reviews": 542,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/fibifriend"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79065009555"
+    },
+    {
+     "type": "viber",
+     "url": "https://viber.click/79065009555"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    34.350846,
+    53.265274
+   ],
+   "seoname": "fibi",
+   "mapUrl": "https://yandex.ru/maps/org/fibi/72298442736/"
+  },
+  {
+   "id": "115457460527",
+   "city": "Владимир",
+   "name": "Маяк",
+   "address": "Владимир, Дворянская улица, 13",
+   "addressShort": "Дворянская ул., 13, Владимир",
+   "phone": "+7 (995) 395-32-12",
+   "phones": [
+    "+7 (995) 395-32-12"
+   ],
+   "hours": "ежедневно, 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1816,
+   "reviews": 1076,
+   "categories": [
+    "Кофейня",
+    "гончарная мастерская",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/lighthousecoffee"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/89953953212"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/lighthouse_coffee_vladimir"
+    }
+   ],
+   "siteUrl": "https://lighthouse-coffee.ru/links/",
+   "urls": [
+    "https://lighthouse-coffee.ru/links/",
+    "http://lighthouse-coffee.ru/"
+   ],
+   "coords": [
+    40.391439,
+    56.126201
+   ],
+   "seoname": "mayak",
+   "mapUrl": "https://yandex.ru/maps/org/mayak/115457460527/"
+  },
+  {
+   "id": "205254740851",
+   "city": "Владимир",
+   "name": "Куртош Кофе",
+   "address": "Владимир, улица Гагарина, 5",
+   "addressShort": "ул. Гагарина, 5, Владимир",
+   "phone": "+7 (993) 192-05-05",
+   "phones": [
+    "+7 (993) 192-05-05"
+   ],
+   "hours": "пн,вт,ср,пт 09:00–20:00; сб,вс 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1893,
+   "reviews": 915,
+   "categories": [
+    "Кофейня",
+    "кафе",
+    "пекарня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/kurtosh"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/kurtoshcoffee"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.403711,
+    56.129746
+   ],
+   "seoname": "kurtosh_kofe",
+   "mapUrl": "https://yandex.ru/maps/org/kurtosh_kofe/205254740851/"
+  },
+  {
+   "id": "207550067774",
+   "city": "Владимир",
+   "name": "Словно в мае",
+   "address": "Владимир, Большая Московская улица, 19",
+   "addressShort": "Большая Московская ул., 19, Владимир",
+   "phone": "+7 (920) 900-32-35",
+   "phones": [
+    "+7 (920) 900-32-35"
+   ],
+   "hours": "пн-пт 09:00–20:00; сб 09:00–21:00; вс 09:00–20:00",
+   "rating": 5.0,
+   "ratingCount": 780,
+   "reviews": 544,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/79209003235"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/slovno_vmae"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.403831,
+    56.12838
+   ],
+   "seoname": "slovno_v_maye",
+   "mapUrl": "https://yandex.ru/maps/org/slovno_v_maye/207550067774/"
+  },
+  {
+   "id": "157029505353",
+   "city": "Вологда",
+   "name": "Бюро",
+   "address": "Вологда, улица Мальцева, 18",
+   "addressShort": "ул. Мальцева, 18, Вологда",
+   "phone": "+7 (921) 127-30-27",
+   "phones": [
+    "+7 (921) 127-30-27"
+   ],
+   "hours": "пн-пт 08:00–22:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1348,
+   "reviews": 753,
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+7(921)127-30-27"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/buro.cafe"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    39.878673,
+    59.220663
+   ],
+   "seoname": "byuro",
+   "mapUrl": "https://yandex.ru/maps/org/byuro/157029505353/"
+  },
+  {
+   "id": "1779772262",
+   "city": "Вологда",
+   "name": "Сладости и Радости",
+   "address": "Вологда, Зосимовская улица, 3",
+   "addressShort": "Зосимовская ул., 3, Вологда",
+   "phone": "+7 (921) 051-22-25",
+   "phones": [
+    "+7 (921) 051-22-25"
+   ],
+   "hours": "пн-пт 07:30–22:00; сб,вс 10:00–22:00",
+   "rating": 4.8,
+   "ratingCount": 1222,
+   "reviews": 634,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/sladostiiradostibot"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79210512225"
+    }
+   ],
+   "siteUrl": "http://sladostiiradosti.ru/",
+   "urls": [
+    "http://sladostiiradosti.ru/"
+   ],
+   "coords": [
+    39.900544,
+    59.221657
+   ],
+   "seoname": "sladosti_i_radosti",
+   "mapUrl": "https://yandex.ru/maps/org/sladosti_i_radosti/1779772262/"
+  },
+  {
+   "id": "58658877572",
+   "city": "Вологда",
+   "name": "Сторис",
+   "address": "Вологда, Предтеченская улица, 22",
+   "addressShort": "Предтеченская ул., 22, Вологда",
+   "phone": "+7 (921) 052-89-38",
+   "phones": [
+    "+7 (921) 052-89-38",
+    "+7 (925) 415-53-71"
+   ],
+   "hours": "пн,вт 08:00–19:00; ср 09:00–18:00; пт 08:00–19:00; сб,вс 10:00–19:00",
+   "rating": 5.0,
+   "ratingCount": 743,
+   "reviews": 416,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/storiescoffee35"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/vologda_stories"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    39.898399,
+    59.218329
+   ],
+   "seoname": "storis",
+   "mapUrl": "https://yandex.ru/maps/org/storis/58658877572/"
+  },
+  {
+   "id": "107039947072",
+   "city": "Иваново",
+   "name": "Десертория",
+   "address": "Иваново, улица Калинина, 6",
+   "addressShort": "ул. Калинина, 6, Иваново",
+   "phone": "+7 (4932) 22-15-15",
+   "phones": [
+    "+7 (4932) 22-15-15",
+    "+7 (908) 562-15-15",
+    "+7 (4932) 22-15-16",
+    "+7 (908) 562-15-16"
+   ],
+   "hours": "пн-ср 08:00–21:00; чт 08:00–18:00; пт-вс 08:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1805,
+   "reviews": 921,
+   "categories": [
+    "Кофейня",
+    "торты на заказ",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/Desertoriya"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79085621515"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/desertoriya_group"
+    }
+   ],
+   "siteUrl": "https://desertoriya.com/",
+   "urls": [
+    "https://desertoriya.com/"
+   ],
+   "coords": [
+    40.980544,
+    57.006843
+   ],
+   "seoname": "desertoriya",
+   "mapUrl": "https://yandex.ru/maps/org/desertoriya/107039947072/"
+  },
+  {
+   "id": "23117220584",
+   "city": "Иваново",
+   "name": "Coffee Becaf",
+   "address": "Иваново, улица Карла Маркса, 3",
+   "addressShort": "ул. Карла Маркса, 3, Иваново",
+   "phone": "+7 (920) 367-47-44",
+   "phones": [
+    "+7 (920) 367-47-44"
+   ],
+   "hours": "пн-ср 07:30–22:00; чт 07:30–20:30; пт-вс 07:30–22:00",
+   "rating": 5.0,
+   "ratingCount": 308,
+   "reviews": 170,
+   "categories": [
+    "Кофе с собой",
+    "кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+79203674744"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79203674744"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/becafcoffee"
+    },
+    {
+     "type": "viber",
+     "url": "https://viber.click/79203674744"
+    }
+   ],
+   "siteUrl": "https://becafcoffee.clients.site/",
+   "urls": [
+    "https://becafcoffee.clients.site/"
+   ],
+   "coords": [
+    40.974102,
+    57.016598
+   ],
+   "seoname": "coffee_becaf",
+   "mapUrl": "https://yandex.ru/maps/org/coffee_becaf/23117220584/"
+  },
+  {
+   "id": "88141566071",
+   "city": "Калининград",
+   "name": "Лев Бородинский",
+   "address": "Калининград, Октябрьская улица, 2/3",
+   "addressShort": "Октябрьская ул., 2/3, Калининград",
+   "phone": "+7 (950) 671-94-96",
+   "phones": [
+    "+7 (950) 671-94-96"
+   ],
+   "hours": "пн-пт 08:00–21:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 3021,
+   "reviews": 1549,
+   "categories": [
+    "Пекарня",
+    "кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/levborodinskiybakery"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/kaliningrad_bakery"
+    }
+   ],
+   "siteUrl": "https://levborodinskiy.tilda.ws/",
+   "urls": [
+    "https://levborodinskiy.tilda.ws/"
+   ],
+   "coords": [
+    20.514164,
+    54.705615
+   ],
+   "seoname": "lev_borodinskiy",
+   "mapUrl": "https://yandex.ru/maps/org/lev_borodinskiy/88141566071/"
+  },
+  {
+   "id": "132873121692",
+   "city": "Калининград",
+   "name": "Марсианин",
+   "address": "Калининград, Пролетарская улица, 7",
+   "addressShort": "Пролетарская ул., 7, Калининград",
+   "phone": "+7 (995) 303-69-64",
+   "phones": [
+    "+7 (995) 303-69-64"
+   ],
+   "hours": "ежедневно, 08:00–20:00",
+   "rating": 5.0,
+   "ratingCount": 1387,
+   "reviews": 763,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/марсианин"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79937313696"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/marsianin_coffee"
+    }
+   ],
+   "siteUrl": "https://marsianin.clients.site/",
+   "urls": [
+    "https://marsianin.clients.site/"
+   ],
+   "coords": [
+    20.512539,
+    54.712222
+   ],
+   "seoname": "marsianin",
+   "mapUrl": "https://yandex.ru/maps/org/marsianin/132873121692/"
+  },
+  {
+   "id": "25852283451",
+   "city": "Калининград",
+   "name": "Элеватор",
+   "address": "Калининград, Правая набережная, 21",
+   "addressShort": "Правая наб., 21, Калининград",
+   "phone": "+7 (4012) 52-57-70",
+   "phones": [
+    "+7 (4012) 52-57-70"
+   ],
+   "hours": "ежедневно, 08:00–20:00",
+   "rating": 5.0,
+   "ratingCount": 2973,
+   "reviews": 1523,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/elevator_lumm"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    20.453115,
+    54.704255
+   ],
+   "seoname": "elevator",
+   "mapUrl": "https://yandex.ru/maps/org/elevator/25852283451/"
+  },
+  {
+   "id": "155046956951",
+   "city": "Калуга",
+   "name": "Донатс Лаб",
+   "address": "Калуга, улица Ленина, 62",
+   "addressShort": "ул. Ленина, 62, Калуга",
+   "phone": "+7 (4842) 59-55-96",
+   "phones": [
+    "+7 (4842) 59-55-96",
+    "+7 (903) 636-55-96"
+   ],
+   "hours": "пн-сб 09:00–21:00; вс 12:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 601,
+   "reviews": 387,
+   "categories": [
+    "Кондитерская",
+    "кофейня",
+    "торты на заказ"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/donutslab"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/donutslab"
+    },
+    {
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOKqZrfJaWXjYwEbU2xwqJL7YFv5Ic1hb5X_L1JzA_g1T8ZfEZI"
+    }
+   ],
+   "siteUrl": "https://donutslab.ru/",
+   "urls": [
+    "https://donutslab.ru/",
+    "https://dzen.ru/donutslab?share_to=link"
+   ],
+   "coords": [
+    36.267221,
+    54.519173
+   ],
+   "seoname": "donats_lab",
+   "mapUrl": "https://yandex.ru/maps/org/donats_lab/155046956951/"
+  },
+  {
+   "id": "1663096821",
+   "city": "Калуга",
+   "name": "Кофейня 1554",
+   "address": "Калуга, улица Дзержинского, 64",
+   "addressShort": "ул. Дзержинского, 64, Калуга",
+   "phone": "+7 (910) 606-15-54",
+   "phones": [
+    "+7 (910) 606-15-54"
+   ],
+   "hours": "пн-ср 08:00–22:00; чт 08:00–17:00; пт 08:00–22:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1253,
+   "reviews": 547,
+   "categories": [
+    "Кофейня",
+    "магазин кофе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/cafe1554"
+    }
+   ],
+   "siteUrl": "https://1554.coffee/",
+   "urls": [
+    "https://1554.coffee/"
+   ],
+   "coords": [
+    36.259596,
+    54.512214
+   ],
+   "seoname": "kofeynya_1554",
+   "mapUrl": "https://yandex.ru/maps/org/kofeynya_1554/1663096821/"
+  },
+  {
+   "id": "88935983253",
+   "city": "Калуга",
+   "name": "МериМур",
+   "address": "Калуга, улица Кирова, 96",
+   "addressShort": "ул. Кирова, 96, Калуга",
+   "phone": "+7 (992) 105-44-02",
+   "phones": [
+    "+7 (992) 105-44-02"
+   ],
+   "hours": "ежедневно, 10:00–00:00",
+   "rating": 5.0,
+   "ratingCount": 315,
+   "reviews": 255,
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/merymur40_bot"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/89921054402"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/merymur40"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    36.270106,
+    54.512674
+   ],
+   "seoname": "merimur",
+   "mapUrl": "https://yandex.ru/maps/org/merimur/88935983253/"
+  },
+  {
+   "id": "121369680077",
+   "city": "Кострома",
+   "name": "Самовар",
+   "address": "Кострома, улица Симановского, 6",
+   "addressShort": "ул. Симановского, 6, Кострома",
+   "phone": "+7 (4942) 31-80-58",
+   "phones": [
+    "+7 (4942) 31-80-58",
+    "+7 (4942) 50-30-35",
+    "+7 (953) 645-51-17"
+   ],
+   "hours": "пн-ср 08:00–22:00; чт 08:00–18:00; пт,сб 08:00–00:00; вс 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 7955,
+   "reviews": 4465,
+   "categories": [
+    "Кафе",
+    "кофейня"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/kafe_samovar44"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.926381,
+    57.769206
+   ],
+   "seoname": "samovar",
+   "mapUrl": "https://yandex.ru/maps/org/samovar/121369680077/"
+  },
+  {
+   "id": "115654195278",
+   "city": "Кострома",
+   "name": "Слоёный",
+   "address": "Кострома, Горная улица, 27А",
+   "addressShort": "Горная ул., 27А, Кострома",
+   "phone": "+7 (910) 378-41-04",
+   "phones": [
+    "+7 (910) 378-41-04"
+   ],
+   "hours": "пн-пт 09:00–21:00; сб,вс 10:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 724,
+   "reviews": 468,
+   "categories": [
+    "Кофейня",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/annasloenii"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/89203914018"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/sloenii"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    40.932061,
+    57.760743
+   ],
+   "seoname": "sloyony",
+   "mapUrl": "https://yandex.ru/maps/org/sloyony/115654195278/"
+  },
+  {
+   "id": "160209770915",
+   "city": "Кострома",
+   "name": "Кофетвик",
+   "address": "Кострома, Советская улица, 30",
+   "addressShort": "Советская ул., 30, Кострома",
+   "phone": "+7 (909) 255-34-00",
+   "phones": [
+    "+7 (909) 255-34-00"
+   ],
+   "hours": "пн-пт 08:00–22:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1652,
+   "reviews": 802,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/coffeetweek"
+    }
+   ],
+   "siteUrl": "http://tweek.coffee/",
+   "urls": [
+    "http://tweek.coffee/"
+   ],
+   "coords": [
+    40.941516,
+    57.76329
+   ],
+   "seoname": "kofetvik",
+   "mapUrl": "https://yandex.ru/maps/org/kofetvik/160209770915/"
+  },
+  {
+   "id": "39111886795",
+   "city": "Курск",
+   "name": "• Пышки • и не только",
+   "address": "Курск, проспект Вячеслава Клыкова, 101",
+   "addressShort": "просп. Вячеслава Клыкова, 101, Курск",
+   "phone": "+7 (929) 035-15-15",
+   "phones": [
+    "+7 (929) 035-15-15"
+   ],
+   "hours": "ежедневно, 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 507,
+   "reviews": 333,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79290351515"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/kursk_cafebakery"
+    }
+   ],
+   "siteUrl": "https://pyshki-i-ne-tolko.clients.site/",
+   "urls": [
+    "https://pyshki-i-ne-tolko.clients.site/"
+   ],
+   "coords": [
+    36.133985,
+    51.716411
+   ],
+   "seoname": "pyshki_i_ne_tolko",
+   "mapUrl": "https://yandex.ru/maps/org/pyshki_i_ne_tolko/39111886795/"
+  },
+  {
+   "id": "127678536354",
+   "city": "Курск",
+   "name": "NBcake",
+   "address": "Курск, улица Димитрова, 66",
+   "addressShort": "ул. Димитрова, 66, Курск",
+   "phone": "+7 (951) 328-36-77",
+   "phones": [
+    "+7 (951) 328-36-77"
+   ],
+   "hours": "ежедневно, 08:00–21:00",
+   "rating": 4.9,
+   "ratingCount": 1219,
+   "reviews": 545,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/nbcake"
+    }
+   ],
+   "siteUrl": "https://nbcake.ru/",
+   "urls": [
+    "https://nbcake.ru/"
+   ],
+   "coords": [
+    36.186874,
+    51.74406
+   ],
+   "seoname": "nbcake",
+   "mapUrl": "https://yandex.ru/maps/org/nbcake/127678536354/"
+  },
+  {
+   "id": "30122471946",
+   "city": "Липецк",
+   "name": "Lipetsk Coffee Company",
+   "address": "Липецк, улица Ленина, 31А",
+   "addressShort": "ул. Ленина, 31А, Липецк",
+   "phone": "+7 (991) 217-05-41",
+   "phones": [
+    "+7 (991) 217-05-41"
+   ],
+   "hours": "пн-ср 08:00–21:00; чт 09:00–17:00; пт 08:00–21:00; сб,вс 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1159,
+   "reviews": 527,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/LCCcoffee"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/lipetsk.coffee.company"
+    }
+   ],
+   "siteUrl": "https://lcc.group/",
+   "urls": [
+    "https://lcc.group/"
+   ],
+   "coords": [
+    39.610333,
+    52.61494
+   ],
+   "seoname": "lipetsk_coffee_company",
+   "mapUrl": "https://yandex.ru/maps/org/lipetsk_coffee_company/30122471946/"
+  },
+  {
+   "id": "82248021123",
+   "city": "Липецк",
+   "name": "Русская трапеза",
+   "address": "Липецк, площадь Плеханова, 1",
+   "addressShort": "площадь Плеханова, 1, Липецк",
+   "phone": "8 (800) 201-45-48",
+   "phones": [
+    "8 (800) 201-45-48"
+   ],
+   "hours": "пн-ср 09:00–22:00; чт 09:00–19:00; пт-вс 09:00–22:00",
+   "rating": 4.8,
+   "ratingCount": 678,
+   "reviews": 418,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "магазин кулинарии"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/russkaya_trapeza"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/russkaya_trapeza_48"
+    }
+   ],
+   "siteUrl": "https://трапеза.рф/",
+   "urls": [
+    "https://трапеза.рф/"
+   ],
+   "coords": [
+    39.596611,
+    52.611589
+   ],
+   "seoname": "russkaya_trapeza",
+   "mapUrl": "https://yandex.ru/maps/org/russkaya_trapeza/82248021123/"
+  },
+  {
+   "id": "194160791241",
+   "city": "Орёл",
+   "name": "Орбита",
+   "address": "Орёл, улица Ломоносова, 6, корп. 1",
+   "addressShort": "ул. Ломоносова, 6, корп. 1, Орёл",
+   "phone": "+7 (991) 095-95-74",
+   "phones": [
+    "+7 (991) 095-95-74"
+   ],
+   "hours": "ежедневно, 08:00–23:00",
+   "rating": 5.0,
+   "ratingCount": 1295,
+   "reviews": 558,
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/orelcoffee1"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/orbitaorel"
+    }
+   ],
+   "siteUrl": "https://yaorbita.ru/",
+   "urls": [
+    "https://yaorbita.ru/"
+   ],
+   "coords": [
+    36.068129,
+    52.981971
+   ],
+   "seoname": "orbita",
+   "mapUrl": "https://yandex.ru/maps/org/orbita/194160791241/"
+  },
+  {
+   "id": "20773616041",
+   "city": "Орёл",
+   "name": "Якофе",
+   "address": "Орёл, улица 60-летия Октября, 28",
+   "addressShort": "ул. 60-летия Октября, 28, Орёл",
+   "phone": "+7 (905) 169-89-39",
+   "phones": [
+    "+7 (905) 169-89-39"
+   ],
+   "hours": "пн-пт 07:30–21:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 260,
+   "reviews": 173,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/yacoffee57"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/yacoffee57"
+    },
+    {
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOJbLsNrjwzYGO14JDAjR9IRh4zaXDOGj_OPQPPJZbm9VY4lJSw"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    36.070383,
+    52.981308
+   ],
+   "seoname": "yakofe",
+   "mapUrl": "https://yandex.ru/maps/org/yakofe/20773616041/"
+  },
+  {
+   "id": "1144761103",
+   "city": "Ростов-на-Дону",
+   "name": "Coffee Man",
+   "address": "Ростов-на-Дону, Пушкинская улица, 74/70А",
+   "addressShort": "Пушкинская ул., 74/70А, Ростов-на-Дону",
+   "phone": "+7 (863) 269-85-64",
+   "phones": [
+    "+7 (863) 269-85-64",
+    "+7 (863) 270-59-89"
+   ],
+   "hours": "ежедневно, 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 3043,
+   "reviews": 1436,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/club71661917"
+    }
+   ],
+   "siteUrl": "http://www.coffeeman.ru/",
+   "urls": [
+    "http://www.coffeeman.ru/"
+   ],
+   "coords": [
+    39.714873,
+    47.224934
+   ],
+   "seoname": "coffee_man",
+   "mapUrl": "https://yandex.ru/maps/org/coffee_man/1144761103/"
+  },
+  {
+   "id": "107208288564",
+   "city": "Ростов-на-Дону",
+   "name": "Питькофе",
+   "address": "Ростов-на-Дону, Пушкинская улица, 120А",
+   "addressShort": "Пушкинская ул., 120А, Ростов-на-Дону",
+   "phone": "+7 (863) 333-38-56",
+   "phones": [
+    "+7 (863) 333-38-56"
+   ],
+   "hours": "ежедневно, 09:00–00:00",
+   "rating": 4.8,
+   "ratingCount": 3330,
+   "reviews": 1482,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/pitcofe"
+    }
+   ],
+   "siteUrl": "https://www.pitcofe.ru/",
+   "urls": [
+    "https://www.pitcofe.ru/"
+   ],
+   "coords": [
+    39.720743,
+    47.226173
+   ],
+   "seoname": "pitkofe",
+   "mapUrl": "https://yandex.ru/maps/org/pitkofe/107208288564/"
+  },
+  {
+   "id": "76405008103",
+   "city": "Ростов-на-Дону",
+   "name": "Зацепи Кофе",
+   "address": "Ростов-на-Дону, Пушкинская улица, 135/33",
+   "addressShort": "Пушкинская ул., 135/33, Ростов-на-Дону",
+   "phone": "+7 (918) 140-10-94",
+   "phones": [
+    "+7 (918) 140-10-94"
+   ],
+   "hours": "пн-ср 07:30–00:00; чт 07:30–18:00; пт-вс 07:30–00:00",
+   "rating": 5.0,
+   "ratingCount": 343,
+   "reviews": 248,
+   "categories": [
+    "Кофейня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/zatsepi_manager"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/zatsepi_coffee"
+    },
+    {
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOLVjLWDbj_LwUR0EYEnRLwNoclNcvS_6iJzI5NiMM2WEyf5z8I"
+    }
+   ],
+   "siteUrl": "https://zatsepicoffee.ru/",
+   "urls": [
+    "https://zatsepicoffee.ru/"
+   ],
+   "coords": [
+    39.719388,
+    47.226441
+   ],
+   "seoname": "zatsepi_kofe",
+   "mapUrl": "https://yandex.ru/maps/org/zatsepi_kofe/76405008103/"
+  },
+  {
+   "id": "73490377138",
+   "city": "Рязань",
+   "name": "Кофе Крафт",
+   "address": "Рязань, Первомайский проспект, 64",
+   "addressShort": "Первомайский просп., 64, Рязань",
+   "phone": "+7 (910) 578-05-63",
+   "phones": [
+    "+7 (910) 578-05-63"
+   ],
+   "hours": "пн-ср 08:00–21:00; чт 08:00–19:00; пт,сб 08:00–21:00; вс 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1381,
+   "reviews": 807,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/coffeecraft_rzn"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79537328535"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/coffeecraftrzn"
+    },
+    {
+     "type": "max",
+     "url": "https://max.ru/id6200014499_bot"
+    }
+   ],
+   "siteUrl": "https://coffeecraft.uds.app/c",
+   "urls": [
+    "https://coffeecraft.uds.app/c"
+   ],
+   "coords": [
+    39.71488,
+    54.629263
+   ],
+   "seoname": "kofe_kraft",
+   "mapUrl": "https://yandex.ru/maps/org/kofe_kraft/73490377138/"
+  },
+  {
+   "id": "46300126446",
+   "city": "Рязань",
+   "name": "Hood",
+   "address": "Рязань, улица Горького, 71",
+   "addressShort": "ул. Горького, 71, Рязань",
+   "phone": "+7 (991) 411-95-65",
+   "phones": [
+    "+7 (991) 411-95-65"
+   ],
+   "hours": "ежедневно, 09:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 830,
+   "reviews": 579,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/79914119565"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/cafe_hood"
+    }
+   ],
+   "siteUrl": "https://taplink.cc/cafe_hood",
+   "urls": [
+    "https://taplink.cc/cafe_hood"
+   ],
+   "coords": [
+    39.737856,
+    54.628411
+   ],
+   "seoname": "hood",
+   "mapUrl": "https://yandex.ru/maps/org/hood/46300126446/"
+  },
+  {
+   "id": "185880962217",
+   "city": "Рязань",
+   "name": "Парфе",
+   "address": "Рязань, Сенная улица, 2",
+   "addressShort": "Сенная ул., 2, Рязань",
+   "phone": "+7 (920) 987-22-20",
+   "phones": [
+    "+7 (920) 987-22-20"
+   ],
+   "hours": "пн-ср 08:00–20:00; чт 08:00–18:00; пт-вс 08:00–20:00",
+   "rating": 5.0,
+   "ratingCount": 351,
+   "reviews": 222,
+   "categories": [
+    "Кондитерская",
+    "кофейня",
+    "торты на заказ"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/parfeshop"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79209872220"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/parfeshop"
+    }
+   ],
+   "siteUrl": "https://parfeshop.clients.site/",
+   "urls": [
+    "https://parfeshop.clients.site/"
+   ],
+   "coords": [
+    39.733758,
+    54.630355
+   ],
+   "seoname": "parfe",
+   "mapUrl": "https://yandex.ru/maps/org/parfe/185880962217/"
+  },
+  {
+   "id": "1743610568",
+   "city": "Смоленск",
+   "name": "Aeblehaven",
+   "address": "Смоленск, Ново-Рославльская улица, 5А",
+   "addressShort": "Ново-Рославльская ул., 5А, Смоленск",
+   "phone": "+7 (950) 708-52-37",
+   "phones": [
+    "+7 (950) 708-52-37"
+   ],
+   "hours": "пн-ср 07:50–22:00; чт 07:50–17:00; пт 07:50–23:00; сб 08:50–23:00; вс 08:50–22:00",
+   "rating": 5.0,
+   "ratingCount": 1858,
+   "reviews": 857,
+   "categories": [
+    "Кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/aeblehavencoffee"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/aeblehaven"
+    }
+   ],
+   "siteUrl": "https://aeblehaven.clients.site/",
+   "urls": [
+    "https://aeblehaven.clients.site/"
+   ],
+   "coords": [
+    32.056862,
+    54.77075
+   ],
+   "seoname": "aeblehaven",
+   "mapUrl": "https://yandex.ru/maps/org/aeblehaven/1743610568/"
+  },
+  {
+   "id": "122030519419",
+   "city": "Смоленск",
+   "name": "Искатели",
+   "address": "Смоленск, улица Ленина, 10",
+   "addressShort": "ул. Ленина, 10, Смоленск",
+   "phone": "+7 (996) 346-60-63",
+   "phones": [
+    "+7 (996) 346-60-63"
+   ],
+   "hours": "ежедневно, 08:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1224,
+   "reviews": 705,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "пекарня"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/iskateli_bistro"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/iskateli_bistro"
+    }
+   ],
+   "siteUrl": "https://bistro-iskateli.ru/",
+   "urls": [
+    "https://bistro-iskateli.ru/"
+   ],
+   "coords": [
+    32.050511,
+    54.782429
+   ],
+   "seoname": "iskateli",
+   "mapUrl": "https://yandex.ru/maps/org/iskateli/122030519419/"
+  },
+  {
+   "id": "64458352918",
+   "city": "Тамбов",
+   "name": "Кофейная 5",
+   "address": "Тамбов, Советская улица, 17",
+   "addressShort": "Советская ул., 17, Тамбов",
+   "phone": "+7 (902) 727-85-55",
+   "phones": [
+    "+7 (902) 727-85-55"
+   ],
+   "hours": "пн-ср 08:00–23:00; чт 09:00–19:00; пт-вс 09:00–23:00",
+   "rating": 4.9,
+   "ratingCount": 993,
+   "reviews": 434,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/kofeynayastation"
+    }
+   ],
+   "siteUrl": "https://kofeynaya.ru/",
+   "urls": [
+    "https://kofeynaya.ru/"
+   ],
+   "coords": [
+    41.470504,
+    52.706119
+   ],
+   "seoname": "kofeynaya_5",
+   "mapUrl": "https://yandex.ru/maps/org/kofeynaya_5/64458352918/"
+  },
+  {
+   "id": "66542191715",
+   "city": "Тамбов",
+   "name": "Формула Кофе",
+   "address": "Тамбов, Советская улица, 84",
+   "addressShort": "Советская ул., 84, Тамбов",
+   "phone": "+7 (953) 120-33-99",
+   "phones": [
+    "+7 (953) 120-33-99"
+   ],
+   "hours": "ежедневно, 08:00–23:00",
+   "rating": 5.0,
+   "ratingCount": 758,
+   "reviews": 380,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/formulacoffee_tmb"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    41.459647,
+    52.715922
+   ],
+   "seoname": "formula_kofe",
+   "mapUrl": "https://yandex.ru/maps/org/formula_kofe/66542191715/"
+  },
+  {
+   "id": "1299770998",
+   "city": "Тверь",
+   "name": "BunaBuna",
+   "address": "Тверь, бульвар Радищева, 26",
+   "addressShort": "бул. Радищева, 26, Тверь",
+   "phone": "+7 (910) 848-49-35",
+   "phones": [
+    "+7 (910) 848-49-35",
+    "+7 (920) 690-73-87"
+   ],
+   "hours": "ежедневно, 07:30–23:00",
+   "rating": 5.0,
+   "ratingCount": 2045,
+   "reviews": 1017,
+   "categories": [
+    "Кофейня",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/BunaCoffeeshop"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/buna_coffee"
+    }
+   ],
+   "siteUrl": "http://bunabuna.ru/",
+   "urls": [
+    "http://bunabuna.ru/"
+   ],
+   "coords": [
+    35.909217,
+    56.857036
+   ],
+   "seoname": "bunabuna",
+   "mapUrl": "https://yandex.ru/maps/org/bunabuna/1299770998/"
+  },
+  {
+   "id": "76077008938",
+   "city": "Тверь",
+   "name": "Testo",
+   "address": "Тверь, Трёхсвятская улица, 35",
+   "addressShort": "Трёхсвятская ул., 35, Тверь",
+   "phone": "+7 (901) 118-58-66",
+   "phones": [
+    "+7 (901) 118-58-66"
+   ],
+   "hours": "ежедневно, 08:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1643,
+   "reviews": 994,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/cafe.testo"
+    }
+   ],
+   "siteUrl": "http://cafetesto.ru/",
+   "urls": [
+    "http://cafetesto.ru/"
+   ],
+   "coords": [
+    35.910748,
+    56.857787
+   ],
+   "seoname": "testo",
+   "mapUrl": "https://yandex.ru/maps/org/testo/76077008938/"
+  },
+  {
+   "id": "138194691241",
+   "city": "Тверь",
+   "name": "Одна Вторая",
+   "address": "Тверь, Свободный переулок, 7",
+   "addressShort": "Свободный пер., 7, Тверь",
+   "phone": "+7 (999) 900-10-17",
+   "phones": [
+    "+7 (999) 900-10-17"
+   ],
+   "hours": "ежедневно, 08:00–23:00",
+   "rating": 5.0,
+   "ratingCount": 860,
+   "reviews": 482,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+79999001017"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/odnavtorayacafe"
+    },
+    {
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOIafvQhCLcPldgdQHkGiofe24PkKf5ReQsRoKU6sgc_9XvwmhI"
+    }
+   ],
+   "siteUrl": "https://одна-вторая.рф/",
+   "urls": [
+    "https://одна-вторая.рф/"
+   ],
+   "coords": [
+    35.904442,
+    56.857403
+   ],
+   "seoname": "odna_vtoraya",
+   "mapUrl": "https://yandex.ru/maps/org/odna_vtoraya/138194691241/"
+  },
+  {
+   "id": "62055257966",
+   "city": "Тула",
+   "name": "Кофе и люди",
+   "address": "Тула, проспект Ленина, 30",
+   "addressShort": "просп. Ленина, 30, Тула",
+   "phone": "+7 (931) 522-06-30",
+   "phones": [
+    "+7 (931) 522-06-30"
+   ],
+   "hours": "ежедневно, 08:00–21:00",
+   "rating": 5.0,
+   "ratingCount": 1035,
+   "reviews": 630,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+fv3ePtFvsFRmMWRi"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/coffee_and_people"
+    }
+   ],
+   "siteUrl": "http://coffeeandpeople.ru/",
+   "urls": [
+    "http://coffeeandpeople.ru/"
+   ],
+   "coords": [
+    37.61227,
+    54.188891
+   ],
+   "seoname": "kofe_i_lyudi",
+   "mapUrl": "https://yandex.ru/maps/org/kofe_i_lyudi/62055257966/"
+  },
+  {
+   "id": "129940711185",
+   "city": "Тула",
+   "name": "Bary Бари",
+   "address": "Тула, улица Фридриха Энгельса, 8",
+   "addressShort": "ул. Фридриха Энгельса, 8, Тула",
+   "phone": "+7 (902) 900-10-00",
+   "phones": [
+    "+7 (902) 900-10-00"
+   ],
+   "hours": "пн-пт 08:00–22:00; сб,вс 09:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 607,
+   "reviews": 353,
+   "categories": [
+    "Кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/barycoffeetula"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/barycoffee"
+    }
+   ],
+   "siteUrl": "http://barycoffee.ru/",
+   "urls": [
+    "http://barycoffee.ru/"
+   ],
+   "coords": [
+    37.614134,
+    54.193732
+   ],
+   "seoname": "bary_bari",
+   "mapUrl": "https://yandex.ru/maps/org/bary_bari/129940711185/"
+  },
+  {
+   "id": "96784625894",
+   "city": "Череповец",
+   "name": "Просвет",
+   "address": "Вологодская область, Череповец, улица Верещагина, 45",
+   "addressShort": "ул. Верещагина, 45, Череповец",
+   "phone": "+7 (911) 515-99-79",
+   "phones": [
+    "+7 (911) 515-99-79"
+   ],
+   "hours": "пн 06:30–19:30; вт,ср 07:30–22:00; чт 08:00–18:00; пт 07:30–22:00; сб,вс 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1289,
+   "reviews": 674,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "пекарня"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/prosvet_xleb"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    37.915529,
+    59.128227
+   ],
+   "seoname": "prosvet",
+   "mapUrl": "https://yandex.ru/maps/org/prosvet/96784625894/"
+  },
+  {
+   "id": "112667494139",
+   "city": "Череповец",
+   "name": "Молоко",
+   "address": "Вологодская область, Череповец, проспект Луначарского, 22",
+   "addressShort": "просп. Луначарского, 22, Череповец",
+   "phone": "+7 (921) 137-63-67",
+   "phones": [
+    "+7 (921) 137-63-67"
+   ],
+   "hours": "ежедневно, 08:00–22:00",
+   "rating": 4.7,
+   "ratingCount": 421,
+   "reviews": 256,
+   "categories": [
+    "Кофейня",
+    "кондитерская",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/MOLOKO_che"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79211376367"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/moloko.cafe"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    37.92495,
+    59.126788
+   ],
+   "seoname": "moloko",
+   "mapUrl": "https://yandex.ru/maps/org/moloko/112667494139/"
+  },
+  {
+   "id": "1172370345",
+   "city": "Ярославль",
+   "name": "Рога и копыта",
+   "address": "Ярославль, Первомайская улица, 59/40",
+   "addressShort": "Первомайская ул., 59/40, Ярославль",
+   "phone": "+7 (4852) 30-73-91",
+   "phones": [
+    "+7 (4852) 30-73-91"
+   ],
+   "hours": "пн-чт 10:00–21:00; пт,сб 10:00–22:00; вс 10:00–21:00",
+   "rating": 4.9,
+   "ratingCount": 4866,
+   "reviews": 2726,
+   "categories": [
+    "Кафе",
+    "кофейня",
+    "кофе с собой"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/rogaikopyta76"
+    }
+   ],
+   "siteUrl": "https://rogaikopita.org/",
+   "urls": [
+    "https://rogaikopita.org/"
+   ],
+   "coords": [
+    39.891166,
+    57.622282
+   ],
+   "seoname": "roga_i_kopyta",
+   "mapUrl": "https://yandex.ru/maps/org/roga_i_kopyta/1172370345/"
+  },
+  {
+   "id": "1385645400",
+   "city": "Ярославль",
+   "name": "Organic Coffee",
+   "address": "Ярославль, Советская улица, 21",
+   "addressShort": "Советская ул., 21, Ярославль",
+   "phone": "+7 (4852) 30-05-38",
+   "phones": [
+    "+7 (4852) 30-05-38"
+   ],
+   "hours": "ежедневно, 08:00–22:00",
+   "rating": 5.0,
+   "ratingCount": 1940,
+   "reviews": 994,
+   "categories": [
+    "Кофейня",
+    "магазин кофе",
+    "кондитерская"
+   ],
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/organic_coffee_yar"
+    }
+   ],
+   "siteUrl": "https://organic-coffee.ru/",
+   "urls": [
+    "https://organic-coffee.ru/"
+   ],
+   "coords": [
+    39.88547,
+    57.632317
+   ],
+   "seoname": "organic_coffee",
+   "mapUrl": "https://yandex.ru/maps/org/organic_coffee/1385645400/"
+  },
+  {
+   "id": "29784412729",
+   "city": "Ярославль",
+   "name": "Утро",
+   "address": "Ярославль, улица Чайковского, 40",
+   "addressShort": "ул. Чайковского, 40, Ярославль",
+   "phone": "+7 (903) 646-08-81",
+   "phones": [
+    "+7 (903) 646-08-81"
+   ],
+   "hours": "ежедневно, 08:00–20:00",
+   "rating": 5.0,
+   "ratingCount": 2296,
+   "reviews": 1281,
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кафе"
+   ],
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.com/utrocoffeespace"
+    }
+   ],
+   "siteUrl": "",
+   "urls": [],
+   "coords": [
+    39.873077,
+    57.626542
+   ],
+   "seoname": "utro",
+   "mapUrl": "https://yandex.ru/maps/org/utro/29784412729/"
+  }
+ ]
+}

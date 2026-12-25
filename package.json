@@ -1,0 +1,18 @@
+﻿{
+  "name": "coffee-demos",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "prestart": "npm run build",
+    "start": "node run.js",
+    "dev": "node run.js --dev",
+    "test": "npm test --prefix backend",
+    "test:security": "node security/security-check.mjs",
+    "audit": "npm audit --prefix backend --omit=dev && npm audit --prefix frontend --omit=dev"
+  }
+}
