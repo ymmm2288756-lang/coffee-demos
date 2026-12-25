@@ -541,7 +541,7 @@ function AboutSection({ clinic, no, hasRating }) {
             <h2 className="display display-wide" id="about-title">
               Кофейня
               <br />
-              <span className="display-brand">в {clinic.cityPrep}.</span>
+              <span className="display-brand">{clinic.cityPrep}.</span>
             </h2>
             <p className="about-sub">
               {clinic.name}
@@ -555,7 +555,7 @@ function AboutSection({ clinic, no, hasRating }) {
           </div>
           <div className="about-body">
             <p className="about-big">
-              {clinic.name} — кофейня в {clinic.cityPrep} по адресу: {fullAddress(clinic)}.
+              {clinic.name} — кофейня {clinic.cityPrep} по адресу: {fullAddress(clinic)}.
               Связаться с кофейней можно по телефону {clinic.phone}
               {clinic.hours ? ", часы работы — " + clinic.hours : ""}.
             </p>
@@ -1182,7 +1182,7 @@ function ClinicPage({ clinic }) {
               <h2>
                 Кофейня
                 <br />
-                <span className="hero-underline">в {clinic.cityPrep}.</span>
+                <span className="hero-underline">{clinic.cityPrep}.</span>
               </h2>
               <div className="hero-slogan-row">
                 <p className="hero-slogan-sub">
@@ -1207,7 +1207,8 @@ function ClinicPage({ clinic }) {
               </a>
               <p className="hero-note">
                 Кофейня
-                <br />в {clinic.cityPrep}
+                <br />
+                {clinic.cityPrep}
               </p>
             </div>
             <div className="hero-progress" id="heroProgress" ref={progressRef} aria-hidden="true"></div>
@@ -1273,7 +1274,7 @@ function ClinicPage({ clinic }) {
           </div>
           <div className="foot-bottom">
             <p>
-              {clinic.heroName} / Кофейня в {clinic.cityPrep}
+              {clinic.heroName} / Кофейня {clinic.cityPrep}
             </p>
             <p>Демо-концепт. Не официальный сайт. Удалим по первой просьбе.</p>
           </div>

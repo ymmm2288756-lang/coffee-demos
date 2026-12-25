@@ -48,7 +48,7 @@ const SOCIAL_LABEL = {
 };
 
 function clinicDescription(c) {
-  const parts = [c.name + " — кофейня в " + c.cityPrep + "."];
+  const parts = [c.name + " — кофейня " + c.cityPrep + "."];
   parts.push("Адрес: " + fullAddress(c) + ".");
   parts.push("Телефон: " + c.phone + ".");
   const write = Array.from(new Set((c.socials || []).map((s) => SOCIAL_LABEL[s.type] || s.type)));
@@ -97,7 +97,7 @@ let count = 0;
 for (const c of data.clinics) {
   const dir = resolve(dist, c.slug);
   mkdirSync(dir, { recursive: true });
-  const title = c.heroName + " · кофейня в " + c.cityPrep + " · демо-концепт";
+  const title = c.heroName + " · кофейня " + c.cityPrep + " · демо-концепт";
   const description = clinicDescription(c);
   let html = applyMeta(template, {
     title,
